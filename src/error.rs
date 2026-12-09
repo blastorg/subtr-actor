@@ -185,5 +185,6 @@ pub fn attribute_to_tag(attribute: &Attribute) -> &str {
         Attribute::DemolishExtended(_) => "AttributeTag::DemolishExtended",
         Attribute::ReplicatedBoost(_) => "AttributeTag::ReplicatedBoost",
         Attribute::LogoData(_) => "AttributeTag::LogoData",
+        _ => "AttributeTag::Unknown",
     }
 }
